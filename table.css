@@ -1,0 +1,33 @@
+.a td{
+    color:rgb(219, 178, 14) ;
+    padding: 10x ;
+}
+i{
+     color:rgba(223, 171, 0, 0.723) ;
+
+}
+
+
+#underline{
+    border-bottom:2px solid rgba(212,175,55,1) ;
+    display:inline-block ;
+    padding-bottom:5px;
+}
+    .report span{
+        border: 1px solid rgba(212,175,55,0,5);
+        margin-right:25px;
+        box-shadow: 2px 2px gray;
+        padding: 2px;
+        display: inline-block;
+        margin-top: 20px;
+
+    }
+    .report span i{
+        padding-left: 25px;
+    }
+    .report div{
+        font-family:georgia;
+        margin-top: 25px;
+        font-size: 18px;
+        font-weight: bold;
+    }

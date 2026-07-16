@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROOM</title>
+    <link rel="stylesheet" href="../style/table.css">
+    <style>
+        /* Fallback styling for centering and padding since obsolete HTML attributes were removed */
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            <caption>
+                <h2><u>Create Room Information</u></h2>
+            </caption>
+            <tr>
+                <td>
+                    <label for="txtRnumber">Room Number</label>
+                </td>
+                <td>
+                    : <input type="text" name="txtRnumber" id="txtRnumber">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtRtype">Room Type</label>
+                </td>
+                <td>
+                    : <select name="txtRtype" id="txtRtype">
+                        <option value="Single">Single Room</option>
+                        <option value="Double">Double Room</option> 
+                        <option value="Family">Family Room</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtRprice">Room Price</label>
+                </td>
+                <td>
+                    : <input type="number" name="txtRprice" id="txtRprice" min="0">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtRstatus">Status</label>
+                </td>
+                <td>
+                    : <select name="txtRstatus" id="txtRstatus">
+                        <option value="Available">Available</option>
+                        <option value="Maintenance">Maintenance</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>  
+</body>
+</html>
